@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>HBD</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT PIXEL -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- MUSIC -->
+<audio loop id="bgMusic">
+  <source src="music/1.mp3" type="audio/mp3">
+</audio>
+
+<!-- PARTICLE -->
+<div class="stars"></div>
+
+<!-- SLIDER -->
+<div class="slider">
+
+  <!-- SLIDE 1 -->
+  <section class="slide active">
+
+    <h1 class="glow title">
+      STARTING.EXE
+    </h1>
+
+    <div class="loading-bar">
+      <div class="loading-fill"></div>
+    </div>
+
+    <p class="subtitle">
+      Loading...
+    </p>
+
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+
+    <h1 class="title">
+      🎂 HAPPY BIRTHDAY 🎂
+    </h1>
+
+    <h2 class="player">
+      PLAYER 1
+    </h2>
+
+    <p class="message">
+      Welcome to the 22 club!!
+    </p>
+
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+
+    <h1 class="title">
+      🎮 CHARACTER PROFILE
+    </h1>
+
+    <div class="profile-box">
+
+      <p>NAME   : PETER ANTONIUS</p>
+      <p>CLASS  : BOYFRIEND</p>
+      <p>LEVEL  : 22</p>
+      <p>SKILL  : BOKEM</p>
+      <p>LOVE POINT : ∞</p>
+
+    </div>
+
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section class="slide">
+
+    <h1 class="title">
+      📸 OUR MEMORIES
+    </h1>
+
+    <div class="gallery">
+
+      <img src="foto/1.JPG">
+      <img src="foto/2.JPG">
+      <img src="foto/3.JPG">
+      <img src="foto/4.JPG">
+      <img src="foto/5.JPG">
+
+    </div>
+
+  </section>
+
+<!-- SLIDE 5 -->
+  <section class="slide">
+
+    <h1>🏆 ACHIEVEMENT UNLOCKED</h1>
+
+    <div class="achievement">
+
+      <p>✔ Pacar Terbaik</p>
+      <p>✔ Safe Place</p>
+      <p>✔ Support System</p>
+      <p>✔ Alasan Aku Senyum </p>
+      <p>✔ Tukang Bikin Ketawa</p>
+
+    </div>
+
+  </section>
+
+  <!-- SLIDE 6 -->
+  <section class="slide">
+
+    <h1 class="title">
+      🎁 OPEN THE GIFT
+    </h1>
+
+    <!-- GIFT -->
+    <div class="gift-box" onclick="openGift()">
+
+      <div class="gift-lid"></div>
+
+      <div class="gift-body"></div>
+
+      <div class="gift-shadow"></div>
+
+    </div>
+
+    <p class="gift-text">
+      Click the gift
+    </p>
+
+    <!-- SURPRISE -->
+    <div id="surprise">
+
+      <h2>🎉 SPECIAL REWARD 🎉</h2>
+
+      <img
+        src="foto/7.jpg"
+        class="surprise-photo"
+      >
+
+      <p class="surprise-message">
+
+        CIHUYYY <br><br>
+
+        Kamu berhasil unlock:
+        <br><br>
+
+        "Pacar Terjamed" 🏆
+
+      </p>
+
+      <button onclick="showLove()">
+        CLAIM ENERGY
+      </button>
+
+      <div id="loveText"></div>
+
+    </div>
+
+  </section>
+
+  <!-- SLIDE 7 -->
+  <section class="slide">
+
+    <h1 class="ending">
+      Thank you for playing!!
+    </h1>
+
+    <h2 class="last">
+      My fav person
+    </h2>
+
+    <button onclick="restartSlides()">
+      RESTART GAME 
+    </button>
+
+  </section>
+
+</div>
+
+<!-- NAVIGATION -->
+<div class="nav-buttons">
+
+  <button onclick="prevSlide()">
+    ⬅
+  </button>
+
+  <button onclick="nextSlide()">
+    ➡
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
